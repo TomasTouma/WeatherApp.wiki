@@ -2,7 +2,7 @@
 
 WeatherApp is a simple and elegant Progressive Web Application (PWA) that allows users to view real-time weather conditions for any city worldwide. Built using Ionic 7+ and Angular Standalone Components, the app delivers a fast, responsive, and installable user experience on both desktop and mobile.
 
-🚀 <b>Features:</b>
+🚀 <h2>Features:</h2>
 
 🔍 Search Weather: Get weather details by city name.
 
