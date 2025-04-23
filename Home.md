@@ -22,8 +22,8 @@ Styling: CSS / SCSS
 To run the project locally:
 
 # Clone the repo
-git clone https://github.com/yourusername/weatherapp.git
-cd weatherapp
+git clone https://github.com/TomasTouma/WeatherApp.git
+cd WeatherApp
 
 # Install dependencies
 npm install
@@ -39,3 +39,5 @@ View live weather information.
 
 🖼️ Screenshots
 
+![Screenshot 2025-04-23 175900](https://github.com/user-attachments/assets/bc912856-aaf0-45f1-bb60-d97a5043ba31)
+![Screenshot 2025-04-23 180203](https://github.com/user-attachments/assets/70ab0d2c-553d-4d29-b728-7508a37a9958)
